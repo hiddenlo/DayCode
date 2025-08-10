@@ -123,11 +123,11 @@ export default function Help() {
             <CardTitle>Get Help / Provide Feedback</CardTitle>
           </div>
           <CardDescription className="space-y-2">
-            <p>Hello! I'm Samrath, the developer of Day Code. If you have any questions, feedback, or need assistance with the app, please fill out the form below.</p>
+            <p>Hello! I'm Shravya, the developer of Day Code. If you have any questions, feedback, or need assistance with the app, please fill out the form below.</p>
             <p className="flex flex-wrap items-center gap-4">
               Connect with me on:
               <a 
-                href="https://www.linkedin.com/in/samrath-reddy/" 
+                href="https://www.linkedin.com/in/shravya-adarapu/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-blue-500 hover:text-blue-700 hover:underline inline-flex items-center"
@@ -140,7 +140,7 @@ export default function Help() {
               
               <span className="text-muted-foreground">|</span>
               <a 
-                href="https://samrathdev.vercel.app/" 
+                href="#" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-green-500 hover:text-green-700 hover:underline inline-flex items-center"
@@ -152,20 +152,6 @@ export default function Help() {
               </a>
 
               <span className="text-muted-foreground">|</span>
-              
-              <a 
-                href="https://x.com/samrathghana" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="text-blue-400 hover:text-blue-600 hover:underline inline-flex items-center"
-                aria-label="X (Twitter)"
-              >
-                <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                </svg>
-              </a>
-              
-              
             </p>
           </CardDescription>
         </CardHeader>
